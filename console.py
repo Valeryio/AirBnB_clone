@@ -9,6 +9,8 @@ from models.user import User
 from models import FileStorage
 
 
+import utils.transport
+import utils.session
 class HBNBCommand(cmd.Cmd):
     """HBNB command interpreter"""
     prompt = "(hbnb)"
